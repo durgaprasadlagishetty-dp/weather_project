@@ -195,9 +195,9 @@ files inside it. Remove this section if you do not have screenshots.
 
 ## Author
 
-**Your Name**
+**Durgaprasad**
 
--   GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
+-   GitHub: https://github.com/durgaprasadlagishetty-dp
 
 ------------------------------------------------------------------------
 

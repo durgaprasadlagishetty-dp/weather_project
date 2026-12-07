@@ -1,4 +1,5 @@
-Weather Forecast Application
+
+<B>Weather Forecast Application</B>
 A web-based weather application built using Python, Django, HTML, CSS,
 and a Weather API. Users can enter a city name and view its current
 weather information.
